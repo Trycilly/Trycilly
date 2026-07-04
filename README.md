@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there👋
 
-<!--
-**Trycilly/Trycilly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Software Engineer from Germany
 
-Here are some ideas to get you started:
+### 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 **Studying:** B.Sc. Software Engineering
+* 🌱 **Currently learning:**
+* 💼 **Experience:** [e.g., Recently completed a 6-month practical semester at TechCompany GmbH as a Backend Intern]
+* 🎯 **Goals:** [e.g., Looking to deepen my knowledge in distributed systems and CI/CD pipelines]
+
+### 🛠️ Tech Stack & Tools
+
+* **Languages:** Java, Python, TypeScript, C++, C#, SQL
+* **Frameworks:** Spring Boot, React, Node.js, FastAPI
+* **Tools:** Git, Docker, GitHub Actions, Linux
+
+### 🚀 Featured Projects
+ * **Comming Soon**
+
+### 📫 Let's Connect!
+
+* **LinkedIn:** **Comming Soon**
+* **Email:** **Comming Soon**
+* **Portfolio:** **Comming Soon**
+
+---
